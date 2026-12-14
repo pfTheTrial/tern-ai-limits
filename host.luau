@@ -175,9 +175,10 @@ end
 -- omp's before normalizing. A helper that fails keeps its last document.
 -- Claude and Codex read the CLIs' own logins, for accounts omp does not have,
 -- and keys-usage.ps1 the API keys saved in the plugin (Factory, OpenCode Go,
--- Command Code); their windows move fast, so they follow the poll. Cursor and
--- Grok poll at most every 15 minutes.
-local HELPERS = { "claude-usage.ps1", "codex-usage.ps1", "cursor-usage.ps1", "grok-usage.ps1", "keys-usage.ps1" }
+-- Command Code); their windows move fast, so they follow the poll, as does
+-- agy-usage.ps1 (Antigravity's model groups, from `agy usage --json`). Cursor
+-- and Grok poll at most every 15 minutes.
+local HELPERS = { "claude-usage.ps1", "codex-usage.ps1", "cursor-usage.ps1", "grok-usage.ps1", "keys-usage.ps1", "agy-usage.ps1" }
 local SLOW_HELPERS: { [string]: boolean } = { ["cursor-usage.ps1"] = true, ["grok-usage.ps1"] = true }
 local HELPER_TIMEOUT_MS = 45 * 1000
 -- Each helper starts a PowerShell; their numbers move slowly, so poll them

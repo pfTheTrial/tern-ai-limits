@@ -14,10 +14,11 @@ The interface is in English, with Brazilian Portuguese as an option (**AI Limits
 | Codex (ChatGPT plan) | your `codex` login, or omp |
 | Cursor | the Cursor app or `cursor-agent login` |
 | Grok | `grok login` |
+| Antigravity | `agy login` (Antigravity CLI), or omp |
 | Factory (Droid) | an API key you save in the plugin, or omp |
 | OpenCode Go | an API key you save in the plugin, or omp |
 | Command Code | an API key you save in the plugin |
-| Antigravity, Devin, Gemini CLI, Kimi, z.ai, MiniMax, Copilot | omp (`omp login <provider>`) |
+| Devin, Gemini CLI, Kimi, z.ai, MiniMax, Copilot | omp (`omp login <provider>`) |
 
 omp is optional. Without it, the plugin reads each tool's own login directly. The plugin only reads those logins: it never refreshes or rewrites another tool's credentials, and each token only goes to its own provider's API.
 

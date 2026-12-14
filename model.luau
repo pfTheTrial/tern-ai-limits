@@ -66,6 +66,7 @@ local NAMES: { [string]: string } = {
 	["opencode-zen"] = "OpenCode Zen",
 	["google-antigravity"] = "Antigravity",
 	["google-gemini-cli"] = "Gemini CLI",
+	["google-ai-ultra"] = "Google AI Ultra",
 	devin = "Devin",
 	["github-copilot"] = "Copilot",
 	cursor = "Cursor",
